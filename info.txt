@@ -1,0 +1,6 @@
+When Notepad opens, type this and save:
+```
+Name: Mohammad Ahmad
+Roll No: FA25-BCS-150
+Department: computer science
+Learning Git is fun!
